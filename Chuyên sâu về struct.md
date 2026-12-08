@@ -1,7 +1,5 @@
 Trước đó ở Section 9 chúng ta đã lướt qua khái niệm cơ bản về `struct`. Để giúp bạn làm chủ hoàn toàn kiểu dữ liệu cấu trúc này (đặc biệt để chuẩn bị làm Mini Project Quản lý Sinh viên hoặc học Danh sách liên kết sau này), dưới đây là phần học **chuyên sâu và thực chiến về `struct`**: từ mảng cấu trúc, lồng cấu trúc cho đến truyền `struct` vào hàm.
 
-  
-
 ## 1. Khái niệm then chốt
 
 - **Mảng cấu trúc (Array of Structs):** Lưu trữ danh sách nhiều đối tượng cùng lúc (ví dụ: 50 sinh viên, 100 sản phẩm). Mỗi phần tử `ds[i]` là một biến `struct` hoàn chỉnh.
@@ -19,11 +17,8 @@ Trước đó ở Section 9 chúng ta đã lướt qua khái niệm cơ bản v�
 
 Chương trình mẫu kết hợp đầy đủ: **Nested Struct + Mảng Struct + Truyền Con trỏ vào hàm**.
 
-  
 
-C
-
-```c
+```C
 #include <stdio.h>
 #include <string.h>
 
