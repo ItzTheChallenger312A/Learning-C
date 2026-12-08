@@ -55,16 +55,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mảng (Arrays).md",
+                "file": "Con trỏ (Pointer) và Quản lý bộ nhớ (Memory Allocation).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mảng (Arrays)"
+              "title": "Con trỏ (Pointer) và Quản lý bộ nhớ (Memory Allocation)"
+            }
+          },
+          {
+            "id": "9b15c8f624050a40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chuyên sâu về struct.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chuyên sâu về struct"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -231,20 +245,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "cd934ed3dcc40d43",
+  "active": "9b15c8f624050a40",
   "lastOpenFiles": [
-    "codes/11052026/bai5.c",
-    "codes/11052026/bai4.c",
-    "codes/11052026/bai3.c",
-    "codes/11052026/bai2.c",
-    "codes/11052026/bai1.c",
-    "codes/11052026",
-    "codes/arrays.c",
-    "codes/input_numbers_with_array.exe",
-    "codes/input_numbers_with_array.c",
-    "codes/251021005260/input_numbers_with_array.c",
     "Con trỏ (Pointer) và Quản lý bộ nhớ (Memory Allocation).md",
+    "Chuyên sâu về struct.md",
+    "Untitled",
+    "codes/Tổng ôn/bai4.c",
+    "codes/Tổng ôn/bai",
+    "codes/Tổng ôn",
+    "codes/30112026/bai4.c",
+    "codes/30112026/bai3.c",
+    "codes/30112026/bai2.c",
+    "codes/30112026/bai1.c",
+    "codes/30112026",
     "Mảng (Arrays).md",
+    "codes/11052026/bai5.c",
     "Lệnh điều kiện - If-else và lệnh lồng if (nested if).md",
     "Screenshot 2026-10-01 150033.png",
     "Screenshot 2026-10-01 145828.png",
@@ -252,7 +267,6 @@
     "Biến (Variables), Kiểu dữ liệu (Data Types) và Nhập xuất cơ bản (Input - Output).md",
     "Pasted image 20261105132649.png",
     "Hàm.md",
-    "Vòng lặp - Loops.md",
-    "Untitled"
+    "Vòng lặp - Loops.md"
   ]
 }
