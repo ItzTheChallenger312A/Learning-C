@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chuyên sâu về struct.md",
+                "file": "Con trỏ (Pointer) và Quản lý bộ nhớ (Memory Allocation).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chuyên sâu về struct"
+              "title": "Con trỏ (Pointer) và Quản lý bộ nhớ (Memory Allocation)"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "f5949d9df88cfb2d",
   "lastOpenFiles": [
+    "Chuyên sâu về struct.md",
     "codes/08122026/Cau2De9.cpp",
     "codes/08122026/Cau2De8.cpp",
     "codes/08122026/Cau2De7.cpp",
@@ -200,12 +201,10 @@
     "codes/08122026/Cau2De20.cpp",
     "codes/08122026/Cau2De2.cpp",
     "codes/08122026/Cau2De19.cpp",
-    "codes/08122026/Cau2De18.cpp",
     "Hàm.md",
     "Mảng (Arrays).md",
     "Vòng lặp - Loops.md",
     "Con trỏ (Pointer) và Quản lý bộ nhớ (Memory Allocation).md",
-    "Chuyên sâu về struct.md",
     "Lệnh điều kiện - If-else và lệnh lồng if (nested if).md",
     "Screenshot 2026-10-01 150033.png",
     "Screenshot 2026-10-01 145828.png",
